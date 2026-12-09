@@ -54,8 +54,8 @@ RUN apt-get update && \
     rm -rf /var/lib/apt/lists/* /usr/src/*
 
 RUN cd /var/www/html && \
-    wget -O download.tar.gz https://get.typo3.org/13.4.40 && \
-    echo "9b51a23252d4e9ab6820902c5d2ba991837ae609cf41b341b838662ac655bfe3 download.tar.gz" > download.tar.gz.sum && \
+    wget -O download.tar.gz https://get.typo3.org/13.4.41 && \
+    echo "c44a2a877452d23b0bfd9808aea20774e34f6169987980205539ee2b4bb1153e download.tar.gz" > download.tar.gz.sum && \
     sha256sum -c download.tar.gz.sum && \
     tar -xzf download.tar.gz && \
     rm download.* && \
